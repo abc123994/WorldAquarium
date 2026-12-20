@@ -23,6 +23,18 @@ struct VisualFrame {
 }
 
 final class VisualEvents {
+    private let prefs: UserDefaults
+    private static let key = "worldaquarium.autoFeedCloseup"
+    private(set) var autoFeed: Bool
+    init(prefs: UserDefaults = .standard) {
+        self.prefs = prefs
+        autoFeed = prefs.bool(forKey: Self.key)
+    }
+    func setAutoFeed(_ on: Bool) {
+        autoFeed = on
+        prefs.set(on, forKey: Self.key)
+        if !on, frame?.source == "auto", frame?.event.kind == "feeding" { stop() }
+    }
     private var epoch: UUID?
     var bound: Bool { epoch != nil }
     private var ecology = "", digest = ""
@@ -124,6 +136,7 @@ final class VisualEvents {
         }
         while let due = queue.first, due.start <= nowMS {
             queue.removeFirst()
+            if due.event.kind == "feeding" && !autoFeed { continue }
             let t = (nowMS-due.start)/1000
             guard !hunting, frame == nil, t < 1,
                   panorama || due.event.kind == "natural_death" else { continue }
@@ -134,7 +147,7 @@ final class VisualEvents {
 
     var status: [String:Any] {
         let e = frame?.event
-        return ["event_id":e?.event_id ?? "", "kind":e?.kind ?? "", "actor_id":e?.actor_id ?? "",
+        return ["auto_feed":autoFeed, "event_id":e?.event_id ?? "", "kind":e?.kind ?? "", "actor_id":e?.actor_id ?? "",
                 "species":e?.species ?? "", "cause":e?.cause ?? "", "elapsed":frame?.elapsed ?? 0,
                 "source":frame?.source ?? ""]
     }

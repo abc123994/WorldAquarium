@@ -478,6 +478,10 @@ private final class App: NSObject, NSApplicationDelegate {
         visualEvents.stop()
         player.replay();rebuildMenu()
     }
+    @objc func toggleFeedCloseup() {
+        visualEvents.setAutoFeed(!visualEvents.autoFeed)
+        rebuildMenu()
+    }
     @objc func replayFeed() {
         guard live, selected == nil, player.frame == nil else { return }
         visualEvents.replay(nowMS:displayedMS)
@@ -978,6 +982,8 @@ private final class App: NSObject, NSApplicationDelegate {
         player.buttonEnabled = !offline && player.ready && selected==nil
         replay.isEnabled=player.buttonEnabled
         if player.frame != nil {item("停止捕食回放",#selector(stopHunt))}
+        let autoFeed = item("自動進食特寫", #selector(toggleFeedCloseup))
+        autoFeed.state = visualEvents.autoFeed ? .on : .off
         let feed = item("重播最近進食", #selector(replayFeed))
         feed.isEnabled = live && visualEvents.latestFeed != nil && visualEvents.frame == nil &&
             selected == nil && player.frame == nil

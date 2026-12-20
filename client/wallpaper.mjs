@@ -12,7 +12,9 @@ feedReplay.textContent='↻ 重播最近進食 (F)'
 const marker=document.createElement('div')
 marker.style.cssText='position:fixed;top:12%;left:50%;transform:translateX(-50%);background:#08272ac9;padding:.7em 1.3em;border-radius:2em;pointer-events:none'
 marker.hidden=true
-document.body.append(replay,feedReplay,marker)
+const feedToggle=document.createElement('button')
+feedToggle.style.bottom='calc(4% + 7em)'
+document.body.append(replay,feedReplay,marker,feedToggle)
 const clamp=(n,l=0,h=1)=>Math.max(l,Math.min(n,h))
 const mix=(a,b,t)=>a+(b-a)*t
 function ease(a,b,x){const u=clamp((x-a)/(b-a));return u*u*(3-2*u)}
@@ -116,6 +118,23 @@ function start(){
   let poses=[],tracked=null,focus=data.meta.eye,zoom=0
   let hits=[],latest=null,active=null,queue=[],idle=0,notice='',until=0,frames=0
   let feed=null,visual=null,timeline=visualTimeline()
+  const pref='worldaquarium.autoFeedCloseup'
+  let temporary=false
+  opts.autoFeed=false
+  try{opts.autoFeed=localStorage.getItem(pref)==='1'}catch{temporary=true}
+  function showFeedOption(){
+    feedToggle.textContent='自動進食特寫：'+(opts.autoFeed?'開':'關')+(temporary?'（本次）':'')
+    feedToggle.setAttribute?.('aria-pressed',String(opts.autoFeed))
+  }
+  function setFeedOption(on){
+    opts.autoFeed=on
+    if(!on&&visual?.source==='auto'&&visual.e.kind==='feeding')visual=null
+    try{localStorage.setItem(pref,on?'1':'0');temporary=false}catch{temporary=true}
+    showFeedOption()
+  }
+  if(location.hash==='#feed-on'||location.hash==='#feed-off')opts.autoFeed=location.hash==='#feed-on'
+  showFeedOption()
+  feedToggle.onclick=()=>setFeedOption(!opts.autoFeed)
   let angle=0,minute=0,phase='',intake=0,drawn=0,fatal=false
   function stop(){
     queue=[];active=null;visual=null;idle=0;marker.hidden=true
@@ -196,7 +215,7 @@ function start(){
     if(p.status)opts.status=!!p.status.value
     if(p.hunts){
       opts.hunts=!!p.hunts.value
-      if(!opts.hunts){queue=[];if(active?.source==='auto')active=null;if(visual?.source==='auto')visual=null}
+      if(!opts.hunts){queue=[];if(active?.source==='auto')active=null;if(visual?.source==='auto'&&visual.e.kind!=='feeding')visual=null}
     }
     if(p.server&&opts.server!==p.server.value){opts.server=p.server.value;motion=null;timeline=visualTimeline();retired.clear();poses=[];tracked=null;confirmed=false;restart()}
   }}
@@ -208,6 +227,37 @@ function start(){
   feedReplay.onclick=()=>{
     if(online&&feed?.feeding&&!active&&!visual)play(feed.feeding,'manual')
   }
+  // No overlay or hit target when idle. Reserve the first touch only for reveal.
+  const inCorner=e=>e.clientX>=innerWidth*.97-255&&e.clientY>=innerHeight*.96-160
+  let hideTimer,firstTouch=false
+  function hideControls(){
+    clearTimeout(hideTimer);hideTimer=undefined
+    document.body.classList?.remove('show-controls')
+  }
+  function reveal(){
+    document.body.classList.add('show-controls')
+    clearTimeout(hideTimer)
+    hideTimer=setTimeout(hideControls,3000)
+  }
+  document.addEventListener('pointermove',e=>{
+    if(e.pointerType==='touch')return
+    if(inCorner(e))reveal()
+    else if(hideTimer)hideControls()
+  })
+  document.addEventListener('pointerdown',e=>{
+    firstTouch=e.pointerType==='touch'&&inCorner(e)&&!document.body.classList.contains('show-controls')
+    if(firstTouch||e.target.closest?.('button'))reveal()
+  },true)
+  document.addEventListener('click',e=>{
+    if(!firstTouch||!e.isTrusted)return
+    firstTouch=false
+    e.preventDefault()
+    e.stopImmediatePropagation()
+  },true)
+  document.addEventListener('pointercancel',()=>{firstTouch=false})
+  document.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')hideControls()})
+  document.addEventListener('visibilitychange',hideControls)
+  window.addEventListener('blur',hideControls)
   canvas.onclick=e=>{
     if(active||visual){stop();return}
     if(tracked){tracked=null;return}
@@ -218,7 +268,7 @@ function start(){
     }
   }
   window.addEventListener('keydown',e=>{
-    if(e.key==='Escape'){tracked=null;stop()}
+    if(e.key==='Escape'){hideControls();tracked=null;stop()}
     if(e.key.toLowerCase()==='s'&&!e.repeat)opts.status=!opts.status
     if(e.key.toLowerCase()==='f'&&!e.repeat)feedReplay.click()
     if(e.key.toLowerCase()==='r'&&!e.repeat)replay.click()
@@ -256,7 +306,7 @@ function start(){
     }
     // Consume even while disabled/busy. A skipped or stopped cue never catches up.
     const cue=online&&timeline.due(displayMs)
-    if(cue&&opts.hunts&&!active&&!visual&&(!tracked||cue.e.kind==='natural_death')){
+    if(cue&&(cue.e.kind==='feeding'?opts.autoFeed:opts.hunts)&&!active&&!visual&&(!tracked||cue.e.kind==='natural_death')){
       const elapsed=(displayMs-cue.ms)/1000
       if(elapsed<1&&(cue.e.kind==='natural_death'||!tracked&&!zoom))play(cue.e,'auto',elapsed)
     }

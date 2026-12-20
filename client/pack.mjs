@@ -57,7 +57,7 @@ const js=(await build({entryPoints:['wallpaper.mjs'],bundle:true,write:false,tar
 const data={server,meta,state,vs,frag}
 for(const key of ['vtx','idx'])data[key]=read(key).toString('base64')
 const page=`<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>World Aquarium</title>
-<style>body{margin:0;background:#092325;color:#ffecc3;overflow:hidden;font:13px system-ui}canvas{display:block;width:100vw;height:100vh}button{position:fixed;right:3%;bottom:4%;background:#08272ab3;color:#f2e7c8;border:1px solid #f2e7c854;border-radius:2em;padding:.6em 1em;opacity:.6;cursor:pointer}button:hover,button:focus{opacity:1}aside{white-space:pre-line;line-height:1.7;position:fixed;bottom:4%;left:3%;text-shadow:0 1px 4px #001;letter-spacing:.08em;pointer-events:none}</style>
+<style>body{margin:0;background:#092325;color:#ffecc3;overflow:hidden;font:13px system-ui}canvas{display:block;width:100vw;height:100vh}body:not(.show-controls) button{visibility:hidden;pointer-events:none}button{position:fixed;right:3%;bottom:4%;background:#08272ab3;color:#f2e7c8;border:1px solid #f2e7c854;border-radius:2em;padding:.6em 1em;opacity:.6;cursor:pointer}button:hover,button:focus{opacity:1}aside{white-space:pre-line;line-height:1.7;position:fixed;bottom:4%;left:3%;text-shadow:0 1px 4px #001;letter-spacing:.08em;pointer-events:none}</style>
 <canvas></canvas><aside></aside><script id="assets" type="application/json">${JSON.stringify(data).replaceAll('<','\\u003c')}</script><script>${js}</script></html>`
 const target=process.env.OUTPUT||'dist'
 fs.mkdirSync(target,{recursive:true})
