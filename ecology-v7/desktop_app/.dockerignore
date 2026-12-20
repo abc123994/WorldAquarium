@@ -1,0 +1,9 @@
+*
+!ecology-plan-v3/
+!ecology-plan-v3/*.md
+!r2-engine/
+!r2-engine/*.mjs
+r2-engine/*.test.mjs
+!river.clearance
+!motion.mjs
+!r2-authority.mjs

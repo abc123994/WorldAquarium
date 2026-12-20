@@ -1,0 +1,35 @@
+{
+  "title": "World Aquarium · S2",
+  "type": "web",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "server": {
+        "text": "世界服務 URL",
+        "type": "textinput",
+        "value": "http://127.0.0.1:8878",
+        "order": 0
+      },
+      "fps": {
+        "text": "FPS",
+        "type": "slider",
+        "value": 24,
+        "min": 12,
+        "max": 60,
+        "order": 1
+      },
+      "status": {
+        "text": "顯示時間和連線狀態",
+        "type": "bool",
+        "value": false,
+        "order": 2
+      },
+      "hunts": {
+        "text": "自動播放捕食",
+        "type": "bool",
+        "value": true,
+        "order": 3
+      }
+    }
+  }
+}

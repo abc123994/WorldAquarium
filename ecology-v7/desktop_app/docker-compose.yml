@@ -1,0 +1,22 @@
+services:
+  world-sync:
+    build: .
+    ports: ["0.0.0.0:8878:8878"]
+    environment:
+      R2_WALLPAPER_ONLY: "1"
+    volumes:
+      - world-sync-data:/data
+      - type: bind
+        source: ../../client/dist
+        target: /wallpaper
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8878/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  world-sync-data:

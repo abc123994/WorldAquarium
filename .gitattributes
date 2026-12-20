@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.blend binary
+*.png binary
+*.clearance binary
+client/dist/index.html binary
+# Engine input is SHA-256 pinned, including whitespace and line endings.
+ecology-v7/desktop_app/ecology-plan-v3/ECOLOGY-PLAN-v3.2-r2.md binary

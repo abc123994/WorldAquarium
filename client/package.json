@@ -1,0 +1,1 @@
+{"name":"world-aquarium-web-wallpaper","private":true,"type":"module","scripts":{"build":"bash build-public.sh","test":"node --test visual.test.mjs"},"devDependencies":{"@noble/hashes":"2.0.1","esbuild":"0.25.12"}}

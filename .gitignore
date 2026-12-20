@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+*.blend[0-9]*
+node_modules/
+__pycache__/
+*.py[cod]
+.env*
+*.log
+*.zip
+*.app/
+*.jsonl
+r2-state*.json
+evidence/
+backups/

@@ -1,0 +1,1196 @@
+{
+  "PN": {
+    "species": "Prochilodus nigricans",
+    "height": 0.40571,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      0.00762
+    ],
+    "eye": [
+      0.12,
+      -0.02476
+    ],
+    "dorsal": [
+      0.44762,
+      0.18667
+    ],
+    "anal": [
+      0.7619,
+      -0.15238
+    ],
+    "gill": [
+      0.27429,
+      -0.04
+    ],
+    "dorsal_end": [
+      0.62476,
+      0.13905
+    ],
+    "anal_end": [
+      0.88381,
+      -0.07238
+    ],
+    "tail_tip": [
+      1.19238,
+      -0.09714
+    ],
+    "source": {
+      "url": "https://userweb.ucs.louisiana.edu/~jxa4003/Alto-Yurua-Checklist-photos/Characiformes/Characiformes%205-17-10%20mh.html",
+      "image_url": "https://userweb.ucs.louisiana.edu/~jxa4003/Alto-Yurua-Checklist-photos/Characiformes/Prochilodus%20nigricans%20135%20mm.jpg",
+      "author": null,
+      "plate": "MUSM 33744, 135 mm",
+      "date": "2009-02-26",
+      "date_basis": "EXIF DateTimeOriginal"
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "6.jpg",
+    "sha256": "9a64396f489994ac7e4e2edbc9b00592a29627db7414b07f5ea6f16e41055cd6",
+    "transform": "none",
+    "sl_px": 525,
+    "px": {
+      "snout": [
+        7,
+        115
+      ],
+      "base": [
+        532,
+        111
+      ],
+      "eye": [
+        70,
+        128
+      ],
+      "dorsal": [
+        242,
+        17
+      ],
+      "anal": [
+        407,
+        195
+      ],
+      "gill": [
+        151,
+        136
+      ],
+      "dorsal_end": [
+        335,
+        42
+      ],
+      "anal_end": [
+        471,
+        153
+      ],
+      "tail_tip": [
+        633,
+        166
+      ],
+      "depth_x_top_bottom": [
+        256,
+        16,
+        229
+      ]
+    },
+    "notes": "厚唇、拱背，脂鰭及叉尾暗點列；背鰭貼背。",
+    "secondary_only": {
+      "file": "Prnig_u1.jpg",
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=11894&what=species&pic=Prnig_u1.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Prnig_u1.jpg",
+      "author": "Holm, E.",
+      "FishBase": {
+        "Locality": "Peru",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "",
+        "Source": "",
+        "Remark": "ROM 55601"
+      },
+      "sha256": "efdf26a7260692a6182b597ffcb9acbec6cf3fdf81a498cea3ca25c6724ab8f7"
+    }
+  },
+  "CM": {
+    "species": "Colossoma macropomum",
+    "height": 0.42545,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      -0.01789
+    ],
+    "eye": [
+      0.07356,
+      -0.0159
+    ],
+    "dorsal": [
+      0.52087,
+      0.23857
+    ],
+    "anal": [
+      0.73956,
+      -0.17694
+    ],
+    "gill": [
+      0.334,
+      -0.03579
+    ],
+    "dorsal_end": [
+      0.70974,
+      0.14911
+    ],
+    "anal_end": [
+      0.89066,
+      -0.04771
+    ],
+    "tail_tip": [
+      1.21869,
+      0.00795
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=263&what=species&pic=Comac_u3.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Comac_u3.jpg",
+      "author": "Østergaard, T.",
+      "date": "2000-09-01",
+      "plate": "Comac_u3.jpg",
+      "FishBase": {
+        "Locality": "Brazil",
+        "Sex/Stage": "",
+        "Date": "2000-09-01",
+        "Reference": "",
+        "Source": "",
+        "Remark": "size: approx. 85 cm TL; Manaus Fish Market"
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Comac_u3.jpg",
+    "sha256": "a14e5413a55a486063c8d311bb198de2cc00c06ebb76eaac062ba732dc99aaa3",
+    "transform": "none",
+    "sl_px": 503,
+    "px": {
+      "snout": [
+        15,
+        146
+      ],
+      "base": [
+        518,
+        155
+      ],
+      "eye": [
+        52,
+        154
+      ],
+      "dorsal": [
+        277,
+        26
+      ],
+      "anal": [
+        387,
+        235
+      ],
+      "gill": [
+        183,
+        164
+      ],
+      "dorsal_end": [
+        372,
+        71
+      ],
+      "anal_end": [
+        463,
+        170
+      ],
+      "tail_tip": [
+        628,
+        142
+      ],
+      "depth_x_top_bottom": [
+        277,
+        25,
+        239
+      ]
+    },
+    "notes": "約85 cm TL 市場魚，腹側暗斑區；腹緣局部手指遮擋，取其旁最大可辨體高。"
+  },
+  "TA": {
+    "species": "Triportheus angulatus",
+    "height": 0.3327,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      0.01331
+    ],
+    "eye": [
+      0.07985,
+      0.0019
+    ],
+    "dorsal": [
+      0.57414,
+      0.12738
+    ],
+    "anal": [
+      0.69582,
+      -0.15019
+    ],
+    "gill": [
+      0.20342,
+      -0.01901
+    ],
+    "dorsal_end": [
+      0.70913,
+      0.10266
+    ],
+    "anal_end": [
+      0.90684,
+      -0.04753
+    ],
+    "tail_tip": [
+      1.15399,
+      -0.05894
+    ],
+    "source": {
+      "url": "https://userweb.ucs.louisiana.edu/~jxa4003/Alto-Yurua-Checklist-photos/Characiformes/Characiformes%205-17-10%20mh.html",
+      "image_url": "https://userweb.ucs.louisiana.edu/~jxa4003/Alto-Yurua-Checklist-photos/Characiformes/Triportheus%20angulatus%20133.6.jpg",
+      "author": null,
+      "plate": "MUSM 33828, 133 mm",
+      "date": "2009-02-20",
+      "date_basis": "EXIF DateTimeOriginal"
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "2.jpg",
+    "sha256": "c9f5b095f3dd92b89d7227051556b82aba2ee2a27c3f1a1bdfc0fb2dfacc2d43",
+    "transform": "none",
+    "sl_px": 526,
+    "px": {
+      "snout": [
+        16,
+        103
+      ],
+      "base": [
+        542,
+        96
+      ],
+      "eye": [
+        58,
+        102
+      ],
+      "dorsal": [
+        318,
+        36
+      ],
+      "anal": [
+        382,
+        182
+      ],
+      "gill": [
+        123,
+        113
+      ],
+      "dorsal_end": [
+        389,
+        49
+      ],
+      "anal_end": [
+        493,
+        128
+      ],
+      "tail_tip": [
+        623,
+        134
+      ],
+      "depth_x_top_bottom": [
+        167,
+        36,
+        211
+      ]
+    },
+    "notes": "胸腹下凸、長胸鰭，短背鰭後移，臀鰭貼腹。",
+    "secondary_only": {
+      "file": "Trang_u1.jpg",
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=12976&what=species&pic=Trang_u1.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Trang_u1.jpg",
+      "author": "JJPhoto",
+      "FishBase": {
+        "Locality": "",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "",
+        "Source": "",
+        "Remark": "February 2003"
+      },
+      "sha256": "aa08ef782c7ad4370b380a78ee07940b67e957e50708dcbdc5dfd73dee240e04"
+    }
+  },
+  "CH": {
+    "species": "Ctenobrycon hauxwellianus",
+    "height": 0.46833,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      0.06718
+    ],
+    "eye": [
+      0.1094,
+      -0.00768
+    ],
+    "dorsal": [
+      0.42802,
+      0.25144
+    ],
+    "anal": [
+      0.52591,
+      -0.20729
+    ],
+    "gill": [
+      0.23417,
+      -0.03263
+    ],
+    "dorsal_end": [
+      0.60845,
+      0.19578
+    ],
+    "anal_end": [
+      0.86564,
+      0.02111
+    ],
+    "tail_tip": [
+      1.15739,
+      0.10365
+    ],
+    "source": {
+      "url": "https://userweb.ucs.louisiana.edu/~jxa4003/Alto-Yurua-Checklist-photos/Characiformes/Characiformes%205-17-10%20mh.html",
+      "image_url": "https://userweb.ucs.louisiana.edu/~jxa4003/Alto-Yurua-Checklist-photos/Characiformes/Ctenobrycon%20hauxwellianus%2048.9%20mm.jpg",
+      "author": null,
+      "plate": "MUSM 33874, 49 mm",
+      "date": "2009-02-20",
+      "date_basis": "EXIF DateTimeOriginal"
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "0.jpg",
+    "sha256": "d465a85a89ce9ef6da7fa0a335c8552f8a62d1025032ef5db313a012b692810a",
+    "transform": "none",
+    "sl_px": 521,
+    "px": {
+      "snout": [
+        27,
+        169
+      ],
+      "base": [
+        548,
+        134
+      ],
+      "eye": [
+        84,
+        173
+      ],
+      "dorsal": [
+        250,
+        38
+      ],
+      "anal": [
+        301,
+        277
+      ],
+      "gill": [
+        149,
+        186
+      ],
+      "dorsal_end": [
+        344,
+        67
+      ],
+      "anal_end": [
+        478,
+        158
+      ],
+      "tail_tip": [
+        630,
+        115
+      ],
+      "depth_x_top_bottom": [
+        256,
+        38,
+        282
+      ]
+    },
+    "notes": "短吻大眼、肩與尾柄斑、細側線；臀基長，前端與腹鰭重疊。",
+    "secondary_only": {
+      "file": "Cthau_u0.jpg",
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=26443&what=species&pic=Cthau_u0.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Cthau_u0.jpg",
+      "author": "Yuri Hooker/WWF-OPP",
+      "FishBase": {
+        "Locality": "Peru, Beu river, Ucayali",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "",
+        "Source": "",
+        "Remark": "July 2005; Identified by Blanca Rengifo of the Museum of Natural History of the San Marcos University; Photo by Yuri Hooker/WWF-OPP."
+      },
+      "sha256": "94dfd39d942bb8fbe4c25c5d7559710ba0a8425fa9d19024027623947309a397"
+    }
+  },
+  "SF": {
+    "species": "Schizodon fasciatus",
+    "height": 0.26305,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      0.00402
+    ],
+    "eye": [
+      0.08835,
+      0.01004
+    ],
+    "dorsal": [
+      0.3996,
+      0.1747
+    ],
+    "anal": [
+      0.82129,
+      -0.04418
+    ],
+    "gill": [
+      0.21285,
+      -0.00803
+    ],
+    "dorsal_end": [
+      0.56627,
+      0.1506
+    ],
+    "anal_end": [
+      0.93173,
+      -0.03414
+    ],
+    "tail_tip": [
+      1.19277,
+      0.1004
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=23448&what=species&pic=Scfas_u0.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Scfas_u0.jpg",
+      "author": "IBAMA",
+      "date": null,
+      "plate": "Scfas_u0.jpg",
+      "FishBase": {
+        "Locality": "Brazil, Santarém, Pará",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "Ferreira, E.J.G., J.A.S. Zuanon and G.M. dos Santos, 1998 Peixes comerciais do médio Amazonas.",
+        "Source": "",
+        "Remark": ""
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Scfas_u0.jpg",
+    "sha256": "bedb74af59c42bb42a840f1f3594461232fbab5f0aa85ac013fe70fe2b9de92f",
+    "transform": "none",
+    "sl_px": 498,
+    "px": {
+      "snout": [
+        16,
+        145
+      ],
+      "base": [
+        514,
+        143
+      ],
+      "eye": [
+        60,
+        140
+      ],
+      "dorsal": [
+        215,
+        58
+      ],
+      "anal": [
+        425,
+        167
+      ],
+      "gill": [
+        122,
+        149
+      ],
+      "dorsal_end": [
+        298,
+        70
+      ],
+      "anal_end": [
+        480,
+        162
+      ],
+      "tail_tip": [
+        610,
+        95
+      ],
+      "depth_x_top_bottom": [
+        201,
+        60,
+        191
+      ]
+    },
+    "notes": "四道橫帶另有尾柄斑，非第五帶。"
+  },
+  "RM": {
+    "species": "Rhytiodus microlepis",
+    "height": 0.21032,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      0.02381
+    ],
+    "eye": [
+      0.07143,
+      -0.01587
+    ],
+    "dorsal": [
+      0.36905,
+      0.10913
+    ],
+    "anal": [
+      0.78968,
+      -0.05952
+    ],
+    "gill": [
+      0.17857,
+      -0.03175
+    ],
+    "dorsal_end": [
+      0.51984,
+      0.09722
+    ],
+    "anal_end": [
+      0.90278,
+      -0.03175
+    ],
+    "tail_tip": [
+      1.16468,
+      -0.02579
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=51334&what=species&pic=Rhmic_u0.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Rhmic_u0.jpg",
+      "author": "IBAMA",
+      "date": null,
+      "plate": "Rhmic_u0.jpg",
+      "FishBase": {
+        "Locality": "Brazil, Santarém, Pará",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "Ferreira, E.J.G., J.A.S. Zuanon and G.M. dos Santos, 1998 Peixes comerciais do médio Amazonas.",
+        "Source": "",
+        "Remark": ""
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Rhmic_u0.jpg",
+    "sha256": "64d422d613f1042cbace9baa5e937ede443c16cd32381d88fb2bda04346ca90b",
+    "transform": "none",
+    "sl_px": 504,
+    "px": {
+      "snout": [
+        20,
+        134
+      ],
+      "base": [
+        524,
+        122
+      ],
+      "eye": [
+        56,
+        142
+      ],
+      "dorsal": [
+        206,
+        79
+      ],
+      "anal": [
+        418,
+        164
+      ],
+      "gill": [
+        110,
+        150
+      ],
+      "dorsal_end": [
+        282,
+        85
+      ],
+      "anal_end": [
+        475,
+        150
+      ],
+      "tail_tip": [
+        607,
+        147
+      ],
+      "depth_x_top_bottom": [
+        206,
+        79,
+        185
+      ]
+    },
+    "notes": "長低軀幹，背至側上部暗，腹側淡；叉尾中凹。"
+  },
+  "MA": {
+    "species": "Mylossoma aureum",
+    "height": 0.71366,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      0.10132
+    ],
+    "eye": [
+      0.0815,
+      -0.01322
+    ],
+    "dorsal": [
+      0.45595,
+      0.35903
+    ],
+    "anal": [
+      0.59471,
+      -0.3326
+    ],
+    "gill": [
+      0.21586,
+      -0.03304
+    ],
+    "dorsal_end": [
+      0.62335,
+      0.27533
+    ],
+    "anal_end": [
+      0.93833,
+      0.05507
+    ],
+    "tail_tip": [
+      1.20485,
+      0.23568
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=25524&what=species&pic=Myaur_u0.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Myaur_u0.jpg",
+      "author": "IBAMA",
+      "date": null,
+      "plate": "Myaur_u0.jpg",
+      "FishBase": {
+        "Locality": "Brazil, Santarém, Pará",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "Ferreira, E.J.G., J.A.S. Zuanon and G.M. dos Santos, 1998 Peixes comerciais do médio Amazonas.",
+        "Source": "",
+        "Remark": ""
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Myaur_u0.jpg",
+    "sha256": "4486f041dc3e221987f929d8df85c2c58755759728f7c4e7f64026f2485ab811",
+    "transform": "none",
+    "sl_px": 454,
+    "px": {
+      "snout": [
+        43,
+        201
+      ],
+      "base": [
+        497,
+        155
+      ],
+      "eye": [
+        80,
+        207
+      ],
+      "dorsal": [
+        250,
+        38
+      ],
+      "anal": [
+        313,
+        352
+      ],
+      "gill": [
+        141,
+        216
+      ],
+      "dorsal_end": [
+        326,
+        76
+      ],
+      "anal_end": [
+        469,
+        176
+      ],
+      "tail_tip": [
+        590,
+        94
+      ],
+      "depth_x_top_bottom": [
+        250,
+        38,
+        362
+      ]
+    },
+    "notes": "盤狀高身、短尾柄，腹緣與長弧臀鰭交界遇腹鰭，起點為圖讀估計。"
+  },
+  "MF": {
+    "species": "Mesonauta festivus",
+    "height": 0.55417,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      -0.0375
+    ],
+    "eye": [
+      0.225,
+      0.02917
+    ],
+    "dorsal": [
+      0.37917,
+      0.23333
+    ],
+    "anal": [
+      0.55417,
+      -0.3
+    ],
+    "gill": [
+      0.4125,
+      -0.0875
+    ],
+    "dorsal_end": [
+      0.95,
+      0.07083
+    ],
+    "anal_end": [
+      0.92917,
+      -0.14167
+    ],
+    "tail_tip": [
+      1.40833,
+      -0.025
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=11140&what=species&pic=Mefes_u2.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Mefes_u2.jpg",
+      "author": "Bukkems, J.",
+      "date": null,
+      "plate": "Mefes_u2.jpg",
+      "FishBase": {
+        "Locality": "",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "",
+        "Source": "",
+        "Remark": ""
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Mefes_u2.jpg",
+    "sha256": "626358e7910be67765870b1decdd8aaa8477ca59529f8043a7a9faff0bbcd9e0",
+    "transform": "mirror horizontal then rotate +20° CCW expand (Pillow)",
+    "sl_px": 240,
+    "px": {
+      "snout": [
+        182,
+        201
+      ],
+      "base": [
+        422,
+        210
+      ],
+      "eye": [
+        236,
+        194
+      ],
+      "dorsal": [
+        273,
+        145
+      ],
+      "anal": [
+        315,
+        273
+      ],
+      "gill": [
+        281,
+        222
+      ],
+      "dorsal_end": [
+        410,
+        184
+      ],
+      "anal_end": [
+        405,
+        235
+      ],
+      "tail_tip": [
+        520,
+        207
+      ],
+      "depth_x_top_bottom": [
+        319,
+        140,
+        273
+      ]
+    },
+    "notes": "原照向右且仰首，校正後量測；暗帶從眼斜向背，絲狀腹鰭，尾斑另見 DATZ Mefes_u3。",
+    "secondary_only": {
+      "file": "Mefes_u3.jpg",
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=11140&what=species&pic=Mefes_u3.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Mefes_u3.jpg",
+      "author": "DATZ",
+      "FishBase": {
+        "Locality": "Brazil, Santarém, Pará",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "Stawikowski, R. and U. Werner, 1998 Die Buntbarsche Amerikas, Band 1.",
+        "Source": "",
+        "Remark": "Photo by Rainer Stawikowski."
+      },
+      "sha256": "55e7e62b153992153388b632564a02b6e2b15cac7478386a510800dafc7db966"
+    }
+  },
+  "AO": {
+    "species": "Astronotus ocellatus",
+    "height": 0.45161,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      -0.00645
+    ],
+    "eye": [
+      0.10968,
+      0.03441
+    ],
+    "dorsal": [
+      0.33548,
+      0.22366
+    ],
+    "anal": [
+      0.66452,
+      -0.22366
+    ],
+    "gill": [
+      0.30108,
+      -0.03656
+    ],
+    "dorsal_end": [
+      0.93118,
+      0.07742
+    ],
+    "anal_end": [
+      0.93118,
+      -0.07957
+    ],
+    "tail_tip": [
+      1.25591,
+      -0.03871
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=3612&what=species&pic=Asoce_u4.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Asoce_u4.jpg",
+      "author": "DATZ",
+      "date": null,
+      "plate": "Asoce_u4.jpg",
+      "FishBase": {
+        "Locality": "Brazil, Rio Tefé, Amazon",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "Stawikowski, R. and U. Werner, 1998 Die Buntbarsche Amerikas, Band 1.",
+        "Source": "",
+        "Remark": "Photo by Rainer Stawikowski"
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Asoce_u4.jpg",
+    "sha256": "19085c5ae058fedd6a210a8bb707fb0c277174be933dffb5a5ebc60f5a4ae0ba",
+    "transform": "none",
+    "sl_px": 465,
+    "px": {
+      "snout": [
+        32,
+        154
+      ],
+      "base": [
+        497,
+        157
+      ],
+      "eye": [
+        83,
+        138
+      ],
+      "dorsal": [
+        188,
+        50
+      ],
+      "anal": [
+        341,
+        258
+      ],
+      "gill": [
+        172,
+        171
+      ],
+      "dorsal_end": [
+        465,
+        118
+      ],
+      "anal_end": [
+        465,
+        191
+      ],
+      "tail_tip": [
+        616,
+        172
+      ],
+      "depth_x_top_bottom": [
+        283,
+        50,
+        260
+      ]
+    },
+    "notes": "Rio Tefé，厚頭、上側尾斑暖邊，連續背鰭折伏，鰭基與軀幹交界估讀。"
+  },
+  "HM": {
+    "species": "Hoplias malabaricus",
+    "height": 0.25549,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      -0.00798
+    ],
+    "eye": [
+      0.06786,
+      0.01597
+    ],
+    "dorsal": [
+      0.47705,
+      0.09581
+    ],
+    "anal": [
+      0.8004,
+      -0.11776
+    ],
+    "gill": [
+      0.2495,
+      -0.02395
+    ],
+    "dorsal_end": [
+      0.65269,
+      0.06786
+    ],
+    "anal_end": [
+      0.90818,
+      -0.07784
+    ],
+    "tail_tip": [
+      1.18164,
+      0.01597
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=4757&what=species&pic=Homal_u3.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Homal_u3.jpg",
+      "author": "Sverlij, S.",
+      "date": null,
+      "plate": "Homal_u3.jpg",
+      "FishBase": {
+        "Locality": "",
+        "Sex/Stage": "",
+        "Date": "",
+        "Reference": "",
+        "Source": "",
+        "Remark": ""
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Homal_u3.jpg",
+    "sha256": "d04815ef893b52261413727d9e889561db95ff582971f4057dc897cf48c57c72",
+    "transform": "none",
+    "sl_px": 501,
+    "px": {
+      "snout": [
+        22,
+        99
+      ],
+      "base": [
+        523,
+        103
+      ],
+      "eye": [
+        56,
+        91
+      ],
+      "dorsal": [
+        261,
+        51
+      ],
+      "anal": [
+        423,
+        158
+      ],
+      "gill": [
+        147,
+        111
+      ],
+      "dorsal_end": [
+        349,
+        65
+      ],
+      "anal_end": [
+        477,
+        138
+      ],
+      "tail_tip": [
+        614,
+        91
+      ],
+      "depth_x_top_bottom": [
+        250,
+        52,
+        180
+      ]
+    },
+    "notes": "大口，背鰭單一，尾緣部分缺損；頭部曝光不均，眼心低對比。"
+  },
+  "OB": {
+    "species": "Osteoglossum bicirrhosum",
+    "height": 0.19643,
+    "snout": [
+      0.0,
+      0.0
+    ],
+    "base": [
+      1.0,
+      -0.03968
+    ],
+    "eye": [
+      0.0754,
+      -0.03373
+    ],
+    "dorsal": [
+      0.57738,
+      0.03373
+    ],
+    "anal": [
+      0.45833,
+      -0.15476
+    ],
+    "gill": [
+      0.18651,
+      -0.06349
+    ],
+    "dorsal_end": [
+      0.99008,
+      0.00397
+    ],
+    "anal_end": [
+      0.99008,
+      -0.07738
+    ],
+    "tail_tip": [
+      1.08135,
+      -0.04167
+    ],
+    "source": {
+      "url": "https://www.fishbase.se/photos/PicturesSummary.php?ID=6234&what=species&pic=Osbic_u7.jpg",
+      "image_url": "https://www.fishbase.se/images/species/Osbic_u7.jpg",
+      "author": "Muséum-Aquarium de Nancy/B. Alenda",
+      "date": "2012-08-02",
+      "plate": "Osbic_u7.jpg",
+      "FishBase": {
+        "Locality": "",
+        "Sex/Stage": "",
+        "Date": "2012-08-02",
+        "Reference": "",
+        "Source": "",
+        "Remark": "Photo by B. Alenda."
+      }
+    },
+    "stage": "未標明；僅作該個體體形參照，不推定成熟或幼體",
+    "retrieved": "2026-12-20",
+    "file": "Osbic_u7.jpg",
+    "sha256": "2388ae2f8fc6102b78964b1861380f337190838d0ce0e0cf1cc7ffb30b8850a8",
+    "transform": "none",
+    "sl_px": 504,
+    "px": {
+      "snout": [
+        72,
+        111
+      ],
+      "base": [
+        576,
+        131
+      ],
+      "eye": [
+        110,
+        128
+      ],
+      "dorsal": [
+        363,
+        94
+      ],
+      "anal": [
+        303,
+        189
+      ],
+      "gill": [
+        166,
+        143
+      ],
+      "dorsal_end": [
+        571,
+        109
+      ],
+      "anal_end": [
+        571,
+        150
+      ],
+      "tail_tip": [
+        617,
+        132
+      ],
+      "depth_x_top_bottom": [
+        338,
+        94,
+        193
+      ]
+    },
+    "notes": "不含鬚；上翹吻、長胸鰭，臀起點早於背鰭，背臀末端與小尾交界為估讀。"
+  }
+}
